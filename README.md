@@ -1,5 +1,6 @@
 # Sabidesk test builds
-\n*Your AI & business Assistant for WhatsApp*
+
+*Your AI & business Assistant for WhatsApp*
 
 This repository holds test builds of the Sabidesk Android app. It has no source code.
 
